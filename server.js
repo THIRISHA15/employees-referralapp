@@ -4,6 +4,7 @@ const session = require("express-session");
 const mysql = require("mysql2/promise");
 const bcrypt = require("bcryptjs");
 const path = require("path");
+const fs = require("fs");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
